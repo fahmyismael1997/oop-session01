@@ -85,6 +85,16 @@
 
             #endregion
 
+
+            #region Question 4
+            //Print the three shipments using the integer indexer.
+
+            for (int i = 0; i < 3; i++)
+            {
+                deliveryCenter[i].PrintShipment();
+                Console.WriteLine("______________________");
+            }
+            #endregion
             #endregion
         }
     }
