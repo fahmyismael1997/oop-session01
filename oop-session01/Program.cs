@@ -47,7 +47,7 @@
 
             //b. Read data for three shipments from the user. 
             // c.Create each Shipment and add it to the DeliveryCenter.
-            for (int i = 0; i < 3; i++)
+            for (int i = 0; i < 1; i++)
             {
                 Console.WriteLine($"Enter Shipment {i+1} Data");
 
@@ -89,11 +89,27 @@
             #region Question 4
             //Print the three shipments using the integer indexer.
 
-            for (int i = 0; i < 3; i++)
+            for (int i = 0; i < 1; i++)
             {
                 deliveryCenter[i].PrintShipment();
                 Console.WriteLine("______________________");
             }
+
+            #region Question 5
+            Console.Write("\nEnter tracking code to search: ");
+            string searchCode = Console.ReadLine();
+
+            Shipment found = deliveryCenter[searchCode];
+
+            if (!string.IsNullOrWhiteSpace(found.TrackingCode))
+            {
+                found.PrintShipment();
+            }
+            else
+            {
+                Console.WriteLine("Shipment not found");
+            }
+            #endregion
             #endregion
             #endregion
         }

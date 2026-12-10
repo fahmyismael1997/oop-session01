@@ -92,7 +92,7 @@ namespace oop_session01
             Console.WriteLine($"Description   : {Description}");
             Console.WriteLine($"Weight        : {Weight}");
             Console.WriteLine($"Delivery Fee  : {DeliveryFee}");
-            Console.WriteLine($"Destination   : {Destination}");
+            Console.WriteLine($"Destination   : {Destination.GetFullAddress()}");
             Console.WriteLine($"Estimated Cost: {EstimatedCost}");
         }
     }
