@@ -43,7 +43,50 @@
 
             #endregion
 
+            #region Question 2&3
+
+            //b. Read data for three shipments from the user. 
+            // c.Create each Shipment and add it to the DeliveryCenter.
+            for (int i = 0; i < 3; i++)
+            {
+                Console.WriteLine($"Enter Shipment {i+1} Data");
+
+                Console.Write("Tracking Code: ");
+                string code = Console.ReadLine();
+
+                Console.Write("Description: ");
+                string desc = Console.ReadLine();
+
+                Console.Write("Weight: ");
+                double.TryParse(Console.ReadLine(), out double weight);
+
+                Console.Write("Delivery Fee: ");
+                decimal.TryParse(Console.ReadLine(), out decimal fee);
+
+                Console.Write("Building Number: ");
+                int.TryParse(Console.ReadLine(), out int building);
+
+                Console.Write("Street: ");
+                string street = Console.ReadLine();
+
+                Console.Write("City: ");
+                string city = Console.ReadLine();
+
+                DeliveryAddress address = new DeliveryAddress(building, street, city);
+                Shipment shipment = new Shipment(code, desc, weight, fee, address);
+
+                bool added = deliveryCenter.AddShipment(shipment);
+                Console.WriteLine(added ? "\nShipment added successfully." : "Center is full or invalid tracking code.");
+                Console.WriteLine("======================================================================");
+
+        }
+
+
+
+            #endregion
+
             #endregion
         }
     }
 }
+
