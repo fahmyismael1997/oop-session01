@@ -100,6 +100,7 @@
              Ask the user to enter a tracking code. 
              f) f. Search for the shipment using the string indexer. 
              g) g. Print the shipment if found; otherwise print:Shipment not found.*/
+
             Console.Write("\nEnter tracking code to search: ");
             string searchCode = Console.ReadLine();
 
