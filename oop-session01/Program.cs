@@ -34,6 +34,16 @@
              * controls Read and write tha data
             */
             #endregion
+
+            #region Part 02 : Practical 
+
+            #region Question 1
+            // a. Create a DeliveryCenter. 
+            DeliveryCenter deliveryCenter = new DeliveryCenter();
+
+            #endregion
+
+            #endregion
         }
     }
 }
