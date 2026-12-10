@@ -115,6 +115,22 @@
                 Console.WriteLine("Shipment not found");
             }
             #endregion
+
+
+            #region Question 6
+            //h) Demonstrate the DeliveryAddress struct copy behavior. 
+            Console.WriteLine("\n--- DeliveryAddress Copy Behavior ---");
+
+            DeliveryAddress deliveryAddressOrigenal = new DeliveryAddress(20,"Shehab","Giza");
+            DeliveryAddress deliveryAddressCopy = deliveryAddressOrigenal;
+
+            deliveryAddressCopy.BuildingNumber = 30;
+            deliveryAddressCopy.City = "Alex";
+
+            Console.WriteLine($"delivery Address Origenal : {deliveryAddressOrigenal.GetFullAddress()}");
+            Console.WriteLine($"delivery Address Copy : {deliveryAddressCopy.GetFullAddress()}");
+
+            #endregion
             #endregion
             #endregion
         }

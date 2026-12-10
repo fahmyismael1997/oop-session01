@@ -7,9 +7,9 @@ namespace oop_session01
 {
     internal struct DeliveryAddress
     {
-        string City;
-        string Street;
-        int BuildingNumber;
+      public  string City;
+      public  string Street;
+      public  int BuildingNumber;
 
         public DeliveryAddress(int buildingNumber, string street, string city)
         {
